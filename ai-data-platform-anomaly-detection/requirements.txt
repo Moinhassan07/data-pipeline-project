@@ -1,0 +1,7 @@
+pandas
+python-dotenv
+psycopg2-binary
+pymongo
+fastapi
+uvicorn
+kafka-python
