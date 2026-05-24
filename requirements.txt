@@ -5,3 +5,4 @@ pymongo
 fastapi
 uvicorn
 kafka-python
+requests
